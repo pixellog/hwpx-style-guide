@@ -1,0 +1,9 @@
+# 한글 결과 파일은 올리지 않음
+output/**/*.hwpx
+output/**/*.hwp
+# 비교용 덤프(생성물)
+output/compare/
+# 로컬 환경
+.venv/
+__pycache__/
+.DS_Store
